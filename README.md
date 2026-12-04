@@ -1,7 +1,5 @@
 <img width="1000"  alt="image" src="https://img.shields.io/badge/Simple%20Dynamic%20Lighting%20Switcher-indigo?style=plastic&logo=Lightning" />
 
-Made by : <img width="80"  alt="image" src="https://img.shields.io/badge/soorzj-green?style=social&logo=github" />
-
 # <img width="200"  alt="image" src="https://img.shields.io/badge/Introduction-blue" />
 [Go to how to set up section](#-1)
 
@@ -84,6 +82,7 @@ change the `<path to start.bat>` to the path your start.bat actually lives in. F
 * **Watch for key collisions:** Avoid letters used by global hotkeys, GPU overlays, or apps (for example, `Ctrl + Alt + T`, `S`, or `Del`). If `Ctrl + Alt + L` is taken, pick another letter or `F9`–`F12`.
 * **After sign-in or reboot:** Explorer indexes Desktop shortcut hotkeys shortly after sign-in, so wait 10–15 seconds after logging in before testing.
 
+
 ### Why The Script Might Fail Sometimes (and How to Keep It Working)
 
 * **Make sure the paths in both `SilentStart.vbs` and the the `Toggle Dynamic Lighting.lnk` (`Toggle Dynamic Lighting` shortcut) are correct.**
@@ -95,3 +94,7 @@ change the `<path to start.bat>` to the path your start.bat actually lives in. F
   <img  height="500" alt="image" src="https://github.com/user-attachments/assets/2a961b2b-c4e4-4f58-920a-7b1c73247b11" />
 * If you dodnt see either of these, you dont have one : )
 
+
+<p align="center">
+Made by : <a href="https://github.com/soorzj"><img width="80" alt="image" src="https://img.shields.io/badge/soorzj-green?style=social&logo=github" /></a>
+</p>
