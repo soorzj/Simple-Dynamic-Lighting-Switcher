@@ -80,7 +80,7 @@ change the `<path to start.bat>` to the path your start.bat actually lives in. F
 ### Why The Script Might Fail Sometimes (and How to Keep It Working)
 
 * **Make sure the paths in both `SilentStart.vbs` and the the `Toggle Dynamic Lighting.lnk` (`Toggle Dynamic Lighting` shortcut) are correct.**
-* **Make sure your keybaord/mouse/pc case/ anything actuallly supports Windows Dynamic Lighting [How to check that?](#how-to-check-if--my-devices-support-windows-dynamic-lighting)
+* **Make sure your keybaord/mouse/pc case/ anything actuallly supports Windows Dynamic Lighting** [How to check that? See Below](#how-to-check-if--my-devices-support-windows-dynamic-lighting)
 
 ### How to check if my devices support Windows Dynamic Lighting
 * Right Click on empty desktop and select `Personalisation`
