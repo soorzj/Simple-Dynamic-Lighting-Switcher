@@ -74,8 +74,7 @@ change the `<path to start.bat>` to the path your start.bat actually lives in. F
 
 ***
 
-<img width="300"  alt="image" src="https://img.shields.io/badge/⚠️%20Troubleshooting-red" />
-
+# <img width="300"  alt="image" src="https://img.shields.io/badge/⚠️%20Troubleshooting-red" />
 
 ### Why Keyboard Shortcut Might Fail Sometimes (and How to Keep It Working)
 
