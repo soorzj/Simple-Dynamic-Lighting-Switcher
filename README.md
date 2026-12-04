@@ -49,7 +49,8 @@ Set WshShell = Nothing
 
 Windows lets you assign a Shortcut key directly inside a Desktop shortcut's Properties (it automatically becomes Ctrl + Alt + <key>). For it to work reliably every time, keep the shortcut on the Desktop, avoid keys already used by Windows or your apps, and expect a brief delay after signing in while Windows loads shortcuts.
 
-# <img width="300"  alt="image" src="https://img.shields.io/badge/How%20to%20set%20up-gray" />
+# <img width="240"  alt="image" src="https://img.shields.io/badge/How%20to%20set%20up-jade" />
+
 1. Click the green <img height="20" alt="image" src="https://img.shields.io/badge/Code%20⌵-brightgreen" /> And click on `Download Zip`
 2. Extract the zip to some location like `C:\Program Files` or `D:\Scripts` [MAKE SURE YOU REMEMBER THE PATH WHERE U EXTRACTED]
 3. Right Click `SilentStart.vbs` and select `Edit in Notepad` or your favourite Code Editor
