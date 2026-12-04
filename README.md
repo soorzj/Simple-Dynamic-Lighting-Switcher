@@ -1,7 +1,9 @@
-# Simple-Dynamic-Lighting-Switcher
+# Simple Dynamic Lighting Switcher
 
 ## Introcution
 [Go to how to set up section](#how-to-set-up)
+
+This .bat Script switches on/off Windows Dynamic Lighting on your devices, if you have them. The VBScript File opens the .bat file wihtout showing any command windows so its cleaner.
 
 Windows Dynamic Lighting (`Use Dynamic Lighting on my devices`) is controlled by the `AmbientLightingEnabled` DWORD value under `HKCU\Software\Microsoft\Lighting` (`1` = On, `0` = Off). A `.bat` script can read the current value and flip it each time you run it.
 
@@ -80,7 +82,7 @@ change the `<path to start.bat>` to the path your start.bat actually lives in. F
 ### Why The Script Might Fail Sometimes (and How to Keep It Working)
 
 * **Make sure the paths in both `SilentStart.vbs` and the the `Toggle Dynamic Lighting.lnk` (`Toggle Dynamic Lighting` shortcut) are correct.**
-* **Make sure your keybaord/mouse/pc case/ anything actuallly supports Windows Dynamic Lighting** [How to check that? See Below](#how-to-check-if--my-devices-support-windows-dynamic-lighting)
+* **Make sure your keybaord/mouse/pc case/ anything actuallly supports Windows Dynamic Lighting** [How to check that? See Below ⌵](#how-to-check-if--my-devices-support-windows-dynamic-lighting)
 
 ### How to check if my devices support Windows Dynamic Lighting
 * Right Click on empty desktop and select `Personalisation`
