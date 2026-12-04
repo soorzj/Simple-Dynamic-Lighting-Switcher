@@ -1,4 +1,5 @@
-# Simple Dynamic Lighting Switcher
+<img width="1000"  alt="image" src="https://img.shields.io/badge/Simple%20Dynamic%20Lighting%20Switcher-indigo?style=plastic&logo=github" />
+
 
 # <img width="200"  alt="image" src="https://img.shields.io/badge/Introduction-blue" />
 [Go to how to set up section](#-1)
