@@ -1,6 +1,6 @@
 # Simple Dynamic Lighting Switcher
 
-## Introdution
+# <img width="200"  alt="image" src="https://img.shields.io/badge/Introduction-blue" />
 [Go to how to set up section](#how-to-set-up)
 
 This .bat Script switches on/off Windows Dynamic Lighting on your devices, if you have them. The VBScript File opens the .bat file wihtout showing any command windows so its cleaner.
@@ -49,7 +49,7 @@ Set WshShell = Nothing
 
 Windows lets you assign a Shortcut key directly inside a Desktop shortcut's Properties (it automatically becomes Ctrl + Alt + <key>). For it to work reliably every time, keep the shortcut on the Desktop, avoid keys already used by Windows or your apps, and expect a brief delay after signing in while Windows loads shortcuts.
 
-# How to set up
+# <img width="300"  alt="image" src="https://img.shields.io/badge/How%20to%20set%20up-gray" />
 1. Click the green <img height="20" alt="image" src="https://img.shields.io/badge/Code%20⌵-brightgreen" /> And click on `Download Zip`
 2. Extract the zip to some location like `C:\Program Files` or `D:\Scripts` [MAKE SURE YOU REMEMBER THE PATH WHERE U EXTRACTED]
 3. Right Click `SilentStart.vbs` and select `Edit in Notepad` or your favourite Code Editor
@@ -71,6 +71,9 @@ change the `<path to start.bat>` to the path your start.bat actually lives in. F
 9. You may also pin the shortcut to your taskbar for an easier approach
 10. If the keyboard shortcut doesnt work, sign out and sign in again to Windows
 
+***
+
+<img width="300"  alt="image" src="https://img.shields.io/badge/⚠️%20Troubleshooting-red" />
 
 
 ### Why Keyboard Shortcut Might Fail Sometimes (and How to Keep It Working)
