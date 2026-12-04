@@ -1,6 +1,6 @@
 # Simple Dynamic Lighting Switcher
 
-## Introcution
+## Introdution
 [Go to how to set up section](#how-to-set-up)
 
 This .bat Script switches on/off Windows Dynamic Lighting on your devices, if you have them. The VBScript File opens the .bat file wihtout showing any command windows so its cleaner.
