@@ -5,7 +5,7 @@
 
 > [!note]
 > _**No Further Updates will be provided as of now**_ :
-> _This Proeject is 100% complete and dont need any more updates. So it has been Archived 😃_
+> _This Proeject is 100% complete and dont need any more updates. So it has been **[Archived](https://docs.github.com/en/repositories/archiving-a-github-repository/archiving-repositories)**_ 😃
 > 
 This .bat Script switches on/off Windows Dynamic Lighting on your devices, if you have them. The VBScript File opens the .bat file wihtout showing any command windows so its cleaner.
 
