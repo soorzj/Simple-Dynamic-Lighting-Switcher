@@ -3,6 +3,10 @@
 # <img width="200"  alt="image" src="https://img.shields.io/badge/Introduction-blue" />
 [Go to how to set up section](#-1)
 
+> [!note]
+> _**No Further Updates will be provided as of now**_ :
+> _This Proeject is 100% complete and dont need any more updates. So it has been Archived 😃_
+> 
 This .bat Script switches on/off Windows Dynamic Lighting on your devices, if you have them. The VBScript File opens the .bat file wihtout showing any command windows so its cleaner.
 
 Windows Dynamic Lighting (`Use Dynamic Lighting on my devices`) is controlled by the `AmbientLightingEnabled` DWORD value under `HKCU\Software\Microsoft\Lighting` (`1` = On, `0` = Off). A `.bat` script can read the current value and flip it each time you run it.
